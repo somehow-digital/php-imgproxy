@@ -6,6 +6,9 @@ export default defineConfig({
 		name: 'php-imgproxy',
 		preview_urls: true,
 		previews: {},
-		routes: [{ custom_domain: true, pattern: 'php-imgproxy.somehow-digital.dev' }],
+		routes: [
+			{ custom_domain: true, pattern: 'php-imgproxy.somehow-digital.dev' },
+		],
+		workers_dev: false,
 	},
 });
