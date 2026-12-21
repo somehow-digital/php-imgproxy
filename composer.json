@@ -53,9 +53,6 @@
 			"pestphp/pest-plugin": true
 		},
 		"optimize-autoloader": true,
-		"platform": {
-			"php": "8.2.36"
-		},
 		"sort-packages": true
 	},
 	"scripts": {
